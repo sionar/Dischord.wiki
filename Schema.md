@@ -12,6 +12,9 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
++ index on `email, unique: true`
+
+
 ## `servers`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -23,6 +26,9 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
++ index on `name, unique: true`
+
+
 ## `subscribers`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -32,14 +38,19 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
+
 ## `channels`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
+| description | string    |                       |
 | server_id   | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
++ index on `[name, server_id], unique: true`
+
 
 ## `messages`
 | column name | data type | details               |
@@ -52,6 +63,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
+
 ## `mentions`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -60,6 +72,7 @@
 | message_id  | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
 
 ## `friends`
 | column name | data type | details               |
