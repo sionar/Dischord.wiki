@@ -48,5 +48,26 @@
 | user_id     | integer   | not null              |
 | channel_id  | integer   | not null              |
 | content     | text      | not null              |
+| edited      | boolean   |                       |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+## `mentions`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null              |
+| message_id  | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+## `friends`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null              |
+| friend_id   | integer   | not null              |
+| status      | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
