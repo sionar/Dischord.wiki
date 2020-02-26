@@ -22,7 +22,7 @@
 | name        | string    | not null, unique      |
 | owner_id    | integer   | not null              |
 | private     | boolean   |                       |
-| link        | string    | not null              |
+| link        | string    | not null, unique      |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
