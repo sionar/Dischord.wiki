@@ -12,9 +12,6 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-+ index on `email, unique: true`
-
-
 ## `servers`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -22,11 +19,22 @@
 | name        | string    | not null, unique      |
 | owner_id    | integer   | not null              |
 | private     | boolean   |                       |
-| link        | string    | not null, unique      |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
 + index on `name, unique: true`
+
+
+## `server_keys`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| server_key  | string    | not null, unique      |
+| server_id   | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
++ index on `server_key, unique: true`
 
 
 ## `subscribers`
