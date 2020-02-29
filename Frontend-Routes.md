@@ -23,7 +23,7 @@ The following routes, defined in `App`, will render components in the main compo
     + `FriendItem`
   + `CurrentUserBox`
   
-+ `/@me/user_id`
++ `/@me/friendId`
   + `ServerIndex`
     + `ServerIndexItem`
   + `FriendIndex`
