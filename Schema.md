@@ -5,10 +5,10 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | email           | string    | not null, indexed, unique |
-| username        | string    | not null                  |
+| username        | string    | not null, indexed         |
 | usertag         | integer   | not null                  |
 | password_digest | string    | not null                  |
-| session_token   | string    | not null                  |
+| session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -17,7 +17,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null, unique      |
-| owner_id    | integer   | not null              |
+| owner_id    | integer   | not null, foreign_key |
 | private     | boolean   |                       |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
@@ -30,7 +30,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | server_key  | string    | not null, unique      |
-| server_id   | integer   | not null              |
+| server_id   | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -41,8 +41,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| user_id     | integer   | not null              |
-| server_id   | integer   | not null              |
+| user_id     | integer   | not null, foreign key |
+| server_id   | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -53,7 +53,7 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | description | string    |                       |
-| server_id   | integer   | not null              |
+| server_id   | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -64,8 +64,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| user_id     | integer   | not null              |
-| channel_id  | integer   | not null              |
+| user_id     | integer   | not null, foreign key |
+| channel_id  | integer   | not null, foreign key |
 | content     | text      | not null              |
 | edited      | boolean   |                       |
 | created_at  | datetime  | not null              |
@@ -76,8 +76,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| user_id     | integer   | not null              |
-| message_id  | integer   | not null              |
+| user_id     | integer   | not null, foreign key |
+| message_id  | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -86,8 +86,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| user_id     | integer   | not null              |
-| friend_id   | integer   | not null              |
+| user_id     | integer   | not null, foreign key |
+| friend_id   | integer   | not null, foreign key |
 | status      | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
