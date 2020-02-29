@@ -19,15 +19,21 @@
         id: 1,
         name: "Tony's discord",
         private: false,
-        link: "cFFmum"
       },
       2: {
         id: 2,
         name: "Cat server",
         private: true,
-        link: "mfjpK2"
       },
     },
+
+    serverKeys: {
+      1: {
+        serverKey: cFuFmmm,
+        serverId: 1,
+      },
+    },
+
 
     subscribers: {
       11: {
@@ -77,7 +83,6 @@
         content: 'First message! Hi everyone!',
         edited: false,
         created_at: Sun, 01 Jan 2012 00:00:00 +0300,
-        edited_at: Sun, 01 Jan 2012 00:00:00 +0300
       },
 
       129: {
@@ -87,7 +92,6 @@
         content: 'my favorite hobby is sleeping',
         edited: true,
         created_at: Mon, 02 Jan 2012 00:00:00 +0300,
-        edited_at: Mon, 02 Jan 2012 01:00:00 +0300
       },
     },
 
@@ -110,7 +114,7 @@
   },
   errors: {
     createAccount: ["Username cannot be blank"],
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
     serverForm: ["Server name cannot be blank"],
     joinServer: ["Invalid server invite code."]
   },
