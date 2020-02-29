@@ -26,6 +26,7 @@ Dischord is a Discord clone that allows users to chat with each other in real ti
 
 ### 6. Direct Messaging via private servers (03/12/2020, 2 days)
   + Logged in users can create a private channel to chat with other logged in users
+  + Both users can see the messages typed to each other
 
 ### 7. Production README (04/13/2018, 0.5 days)
 
