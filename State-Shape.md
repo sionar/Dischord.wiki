@@ -82,7 +82,7 @@
         channelId: 2,
         content: 'First message! Hi everyone!',
         edited: false,
-        created_at: Sun, 01 Jan 2012 00:00:00 +0300,
+        createdAt: Sun, 01 Jan 2012 00:00:00 +0300,
       },
 
       129: {
@@ -91,7 +91,7 @@
         channelId: 3,
         content: 'my favorite hobby is sleeping',
         edited: true,
-        created_at: Mon, 02 Jan 2012 00:00:00 +0300,
+        createdAt: Mon, 02 Jan 2012 00:00:00 +0300,
       },
     },
 
@@ -104,8 +104,8 @@
     },
 
     friends: {
-      user_id: 1,
-      friend_id: 2,
+      userId: 1,
+      friendId: 2,
       status: 'pending'
     },
   },
