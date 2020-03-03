@@ -1,7 +1,7 @@
 # Database Schema
 
 ## `users`
-| column name     | data type | details                   |
+| `column_name`   |`data_type`| `details`                 |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | email           | string    | not null, indexed, unique |
@@ -13,7 +13,7 @@
 | updated_at      | datetime  | not null                  |
 
 ## `servers`
-| column name | data type | details               |
+|`column_name`|`data_type`| `details`             |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null, unique      |
@@ -26,7 +26,7 @@
 
 
 ## `server_keys`
-| column name | data type | details               |
+|`column_name`|`data_type`| `details`             |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | server_key  | string    | not null, unique      |
@@ -38,7 +38,7 @@
 
 
 ## `subscribers`
-| column name | data type | details               |
+|`column_name`|`data_type`| `details`             |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
@@ -48,7 +48,7 @@
 
 
 ## `channels`
-| column name | data type | details               |
+|`column_name`|`data_type`| `details`             |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
@@ -61,7 +61,7 @@
 
 
 ## `messages`
-| column name | data type | details               |
+|`column_name`|`data_type`| `details`             |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
@@ -73,7 +73,7 @@
 
 
 ## `mentions`
-| column name | data type | details               |
+|`column_name`|`data_type`| `details`             |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
@@ -83,7 +83,7 @@
 
 
 ## `friends`
-| column name | data type | details               |
+|`column_name`|`data_type`| `details`             |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
