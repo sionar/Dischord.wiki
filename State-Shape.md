@@ -118,6 +118,6 @@
     serverForm: ["Server name cannot be blank"],
     joinServer: ["Invalid server invite code."]
   },
-  session: { currentUserId: 25 }
+  session: { id: 25 }
 }
 ```
