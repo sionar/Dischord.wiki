@@ -6,7 +6,7 @@ Welcome to the Dischord wiki!
 
 + [MVP list](mvp-list)
 + [Schema](schema)
-+ [Sample State](sample-state)
++ [Sample State](state-shape)
 + [Frontend routes and components](frontend-routes)
 + [Backend routes](backend-routes)
 
