@@ -2,7 +2,7 @@ Welcome to the Dischord wiki!
 
 # Dischord Design Documents
 
-[Dischord Live]()
+[Dischord Live](https://dischord-app.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
