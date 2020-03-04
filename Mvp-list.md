@@ -4,7 +4,7 @@ Dischord is a Discord clone that allows users to chat with each other in real ti
 
 ### 1. Hosting on Heroku (03/02/2020)
 
-### 2. New account creation, login, and guest/demo login (03/04/2020, 3 days)
+### 2. New account creation, login, and guest/demo login (03/05/2020, 3 days)
   * Users can sign up, sign in, log out
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (creating servers, adding friends)
