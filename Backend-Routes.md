@@ -16,7 +16,8 @@
 
 ### `server_keys`
 + `GET /api/server_keys/:server_key` - joins the current user to a server, returns all of the channels on that server, all of the messages for each channel on the server and all of the active users on the server
-+ `POST /api/server_keys/:server_id` - creates a server key for a server
++ `GET /api/servers/:server_id/server_keys` - gets a list of all the server keys for a server
++ `POST /api/servers/:server_id/server_keys` - creates a server key for a server
 
 ### `servers`
 + `GET /api/servers` - retrieves a list of 4 public servers + all servers made by current_user, all of the channels for that server, 50 most recent messages for each channel on that server, and all of the active users on those servers.
