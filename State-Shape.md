@@ -29,6 +29,7 @@
 
     serverKeys: {
       1: {
+        id: 1,
         serverKey: cFuFmmm,
         serverId: 1,
       },
