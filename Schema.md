@@ -16,7 +16,7 @@
 |`column_name`|`data_type`| `details`             |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| name        | string    | not null, unique      |
+| name        | string    | not null      |
 | owner_id    | integer   | not null, foreign_key |
 | private     | boolean   |                       |
 | created_at  | datetime  | not null              |
