@@ -37,7 +37,7 @@
 + index on `server_key, unique: true`
 
 
-## `subscribers`
+## `subscriptions`
 |`column_name`|`data_type`| `details`             |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
