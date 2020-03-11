@@ -67,6 +67,7 @@
 | user_id     | integer   | not null, foreign key |
 | channel_id  | integer   | not null, foreign key |
 | content     | text      | not null              |
+| content_type| string    | not null              |
 | edited      | boolean   |                       |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
